@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Patient Symptom Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Sidebar - Chat History -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2 class="sidebar-title">Chat History</h2>
+                <button class="new-chat-btn" id="newChatBtn" aria-label="Start new chat">
+                    <span class="btn-icon">+</span>
+                    New Chat
+                </button>
+            </div>
+            <div class="chat-list" id="chatList">
+                <!-- Chat items will be inserted here dynamically -->
+            </div>
+        </aside>
+
+        <!-- Main Chat Interface -->
+        <main class="main-content">
+            <header class="chat-header">
+                <h1 class="app-title">AI Patient Symptom Checker</h1>
+            </header>
+
+            <div class="chat-window" id="chatWindow">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message" id="welcomeMessage">
+                        <p>Hello! I'm your AI health assistant. Describe your symptoms and I'll provide guidance based on medical datasets.</p>
+                        <p>For example: "I have fever and headache"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="messageInput" 
+                        placeholder="Describe your symptoms (e.g., I have fever and headache)..."
+                        rows="1"
+                        maxlength="1000"
+                    ></textarea>
+                    <button class="send-btn" id="sendBtn" aria-label="Send message">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <p class="input-hint">Press Enter to send</p>
+            </div>
+
+            <footer class="disclaimer">
+                <p>This AI assistant provides health information based on symptom datasets and machine learning predictions. It is not a substitute for professional medical advice.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Typing indicator template (hidden, cloned when needed) -->
+    <template id="typingIndicatorTemplate">
+        <div class="message bot-message typing-indicator">
+            <div class="message-bubble">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+symptoms,disease,description,precautions,doctor
+fever;headache;fatigue,viral infection,"A viral infection occurs when viruses invade body cells causing fever, weakness and headache.","Drink fluids;Rest well;Monitor temperature",General Physician
+cough;fever;sore throat,flu,"Influenza is a contagious respiratory illness caused by influenza viruses.","Stay hydrated;Take rest;Avoid contact with others",General Physician
+headache;nausea;vomiting,migraine,"Migraine is a neurological condition causing severe headaches often with nausea and sensitivity to light.","Rest in dark room;Avoid triggers;Stay hydrated",Neurologist
+fever;cough;chest pain,pneumonia,"Pneumonia is an infection that inflames the air sacs in one or both lungs.","Rest;Drink fluids;Complete antibiotic course",Pulmonologist
+headache;fever;stiff neck,meningitis,"Meningitis is inflammation of the membranes surrounding the brain and spinal cord.","Seek immediate medical care;Rest;Avoid bright light",Emergency Physician
+fever;rash;joint pain,dengue fever,"Dengue fever is a mosquito-borne viral infection causing high fever and severe joint pain.","Rest;Hydration;Avoid aspirin;Monitor platelet count",General Physician
+fatigue;weight loss;increased thirst,diabetes,"Diabetes is a chronic condition affecting how your body processes blood sugar.","Monitor blood sugar;Balanced diet;Regular exercise",Endocrinologist
+chest pain;shortness of breath;fatigue,heart disease,"Heart disease refers to conditions that affect the heart and blood vessels.","Low salt diet;Exercise;Manage stress",Cardiologist
+abdominal pain;nausea;diarrhea,gastroenteritis,"Gastroenteritis is inflammation of the stomach and intestines often from infection.","Stay hydrated;BRAT diet;Rest",General Physician
+cough;wheezing;shortness of breath,asthma,"Asthma is a respiratory condition causing airway inflammation and breathing difficulty.","Avoid allergens;Use inhaler;Monitor breathing",Pulmonologist
+fever;body ache;sore throat,common cold,"Common cold is a viral infection of the upper respiratory tract.","Rest;Fluids;Over-the-counter remedies",General Physician
+headache;blurred vision;nausea,hypertension,"Hypertension is high blood pressure that can damage blood vessels.","Low sodium diet;Exercise;Reduce stress",Cardiologist
+fever;painful urination;back pain,urinary tract infection,"UTI is an infection in any part of the urinary system.","Drink water;Cranberry juice;Complete antibiotics",Urologist
+joint pain;stiffness;swelling,rheumatoid arthritis,"Rheumatoid arthritis is an autoimmune disorder affecting joints.","Rest;Anti-inflammatory diet;Physical therapy",Rheumatologist
+fever;cough;night sweats,tuberculosis,"Tuberculosis is a serious bacterial infection mainly affecting the lungs.","Complete treatment course;Rest;Proper nutrition",Pulmonologist
+abdominal pain;bloating;constipation,irritable bowel syndrome,"IBS is a disorder affecting the large intestine causing cramping and bowel changes.","Fiber diet;Avoid triggers;Stress management",Gastroenterologist
+fever;sore throat;swollen lymph nodes,strep throat,"Strep throat is a bacterial infection causing throat inflammation.","Complete antibiotics;Rest;Gargle warm salt water",ENT Specialist
+headache;dizziness;ringing in ears,vertigo,"Vertigo is a sensation of spinning or loss of balance.","Avoid sudden movements;Rest;Stay hydrated",ENT Specialist
+skin rash;itching;redness,allergic reaction,"Allergic reaction occurs when immune system overreacts to a substance.","Avoid allergen;Antihistamines;Cold compress",Allergist
+fever;yellow skin;dark urine,hepatitis,"Hepatitis is inflammation of the liver often from viral infection.","Rest;No alcohol;Proper nutrition",Hepatologist
+fatigue;pale skin;shortness of breath,anemia,"Anemia is a condition where blood lacks enough healthy red blood cells.","Iron-rich diet;Vitamin B12;Rest",Hematologist
+back pain;numbness;tingling legs,sciatica,"Sciatica refers to pain radiating along the sciatic nerve.","Rest;Stretching;Physical therapy",Orthopedist
+fever;headache;muscle pain,malaria,"Malaria is a mosquito-borne parasitic disease.","Complete antimalarial treatment;Rest;Hydration",Infectious Disease Specialist
+cough;fever;difficulty breathing,bronchitis,"Bronchitis is inflammation of the bronchial tubes in the lungs.","Rest;Fluids;Humidifier",Pulmonologist
+stomach pain;nausea;loss of appetite,stomach ulcer,"Stomach ulcer is a sore that develops on the lining of the stomach.","Avoid NSAIDs;Small meals;Reduce stress",Gastroenterologist
+headache;fever;eye pain,sinusitis,"Sinusitis is inflammation of the sinus cavities.","Steam inhalation;Rest;Hydration",ENT Specialist
+fever;chills;burning urination,kidney infection,"Kidney infection is a type of UTI that has reached the kidneys.","Antibiotics;Fluids;Rest",Urologist
+chest pain;heartburn;difficulty swallowing,acid reflux,"Acid reflux occurs when stomach acid flows back into the esophagus.","Avoid spicy foods;Small meals;Elevate head while sleeping",Gastroenterologist
+joint pain;fatigue;skin rash,lupus,"Lupus is an autoimmune disease that can affect various body systems.","Sun protection;Rest;Medication compliance",Rheumatologist
+fever;sore throat;fatigue,mononucleosis,"Mononucleosis is a viral infection causing fatigue and swollen lymph nodes.","Rest;Hydration;Avoid contact sports",General Physician
+fever;headache;muscle stiffness,tetanus,"Tetanus is a bacterial infection affecting the nervous system.","Seek immediate care;Wound care;Tetanus vaccine",Emergency Physician
+cough;wheezing;chest tightness,copd,"COPD is a chronic lung disease that blocks airflow.","Quit smoking;Oxygen therapy;Pulmonary rehabilitation",Pulmonologist
+headache;vision problems;nausea,brain tumor,"Brain tumor is an abnormal growth of cells in the brain.","Seek specialist care;Imaging;Treatment plan",Neurologist
+abdominal pain;diarrhea;blood in stool,inflammatory bowel disease,"IBD involves chronic inflammation of the digestive tract.","Medication;Diet management;Stress reduction",Gastroenterologist
+fever;rash;swollen joints,scarlet fever,"Scarlet fever is a bacterial illness that develops from strep throat.","Complete antibiotics;Rest;Isolation",General Physician
+fatigue;hair loss;weight gain,hypothyroidism,"Hypothyroidism is when the thyroid gland does not produce enough hormones.","Thyroid medication;Regular checkups;Iodine",Endocrinologist
+anxiety;racing heart;sweating,panic attack,"Panic attack is sudden intense fear with physical symptoms.","Breathing exercises;Counseling;Avoid triggers",Psychiatrist
+fever;headache;stomach pain,typhoid fever,"Typhoid fever is a bacterial infection spread through contaminated food and water.","Antibiotics;Rest;Hydration",Infectious Disease Specialist
+fever;rash;joint swelling,chikungunya,"Chikungunya is a viral disease transmitted by mosquitoes.","Rest;Hydration;Pain relief",General Physician
+cough;blood in phlegm;chest pain,lung cancer,"Lung cancer is a type of cancer that begins in the lungs.","Quit smoking;Specialist referral;Imaging",Oncologist
+headache;neck pain;numbness,cervical spondylosis,"Cervical spondylosis is degeneration of bones in the neck.","Neck exercises;Proper posture;Physical therapy",Orthopedist
+fever;abdominal pain;jaundice,gallstones,"Gallstones are hardened deposits in the gallbladder.","Low fat diet;Pain management;Consult surgeon",Gastroenterologist
+itching;discharge;pain,yeast infection,"Yeast infection is a fungal infection affecting the genital area.","Antifungal treatment;Hygiene;Breathable clothing",Gynecologist
+fever;sore throat;white patches,thrush,"Thrush is a fungal infection in the mouth.","Antifungal medication;Oral hygiene;Limit sugar",Dentist
+headache;dizziness;confusion,concussion,"Concussion is a traumatic brain injury affecting brain function.","Rest;Avoid activities;Monitor symptoms",Neurologist
+fever;severe headache;photophobia,encephalitis,"Encephalitis is inflammation of the brain.","Hospital care;Antiviral treatment;Supportive care",Neurologist
+painful joints;swelling;redness,gout,"Gout is a form of arthritis caused by uric acid crystal buildup.","Limit purines;Stay hydrated;Medication",Rheumatologist
+fever;cough;runny nose,covid-19,"COVID-19 is a respiratory illness caused by the coronavirus.","Isolation;Rest;Monitor oxygen levels",General Physician
+blurred vision;thirst;fatigue,diabetes type 2,"Type 2 diabetes affects how the body processes blood sugar.","Diet;Exercise;Medication",Endocrinologist
+chest pain;sweating;nausea,heart attack,"Heart attack occurs when blood flow to the heart is blocked.","Call emergency;Aspirin;CPR if needed",Emergency Physician
+fever;body rash;swollen glands,measles,"Measles is a highly contagious viral infection.","Rest;Isolation;Vitamin A",General Physician
+headache;stiff neck;fever,bacterial meningitis,"Bacterial meningitis is a serious infection of the brain lining.","Immediate antibiotics;Hospital care;Isolation",Emergency Physician
+fever;cough;difficulty breathing,croup,"Croup is a viral infection causing airway swelling in children.","Humidified air;Rest;Fluids",Pediatrician
+abdominal pain;fever;nausea,appendicitis,"Appendicitis is inflammation of the appendix requiring urgent care.","Seek emergency care;No food before surgery",Emergency Physician
+fever;headache;muscle aches,lyme disease,"Lyme disease is a bacterial infection from tick bites.","Complete antibiotics;Rest;Tick prevention",Infectious Disease Specialist
+fever;sore throat;fatigue,epstein barr virus,"Epstein-Barr virus causes infectious mononucleosis.","Rest;Hydration;Avoid contact sports",General Physician
+skin redness;swelling;warmth,cellulitis,"Cellulitis is a bacterial skin infection.","Antibiotics;Elevate limb;Rest",General Physician
+headache;fever;confusion,brain abscess,"Brain abscess is a collection of pus in the brain.","Antibiotics;Possible surgery;Hospital care",Neurologist
+fever;cough;night sweats,lung infection,"Lung infection can be bacterial or viral affecting airways.","Antibiotics if bacterial;Rest;Fluids",Pulmonologist
+nausea;vomiting;diarrhea,food poisoning,"Food poisoning results from consuming contaminated food.","Hydration;BRAT diet;Rest",General Physician
+headache;sensitivity to light;sound sensitivity,migraine with aura,"Migraine with aura includes visual or sensory warnings before headache.","Dark quiet room;Medication;Identify triggers",Neurologist
+fever;skin rash;red eyes,kawasaki disease,"Kawasaki disease causes inflammation in blood vessels.","Hospital treatment;IV immunoglobulin;Aspirin",Pediatrician
+fatigue;weight gain;cold sensitivity,hypothyroidism,"Hypothyroidism causes slowed metabolism.","Levothyroxine;Regular monitoring;Iodine",Endocrinologist
+rapid heartbeat;sweating;anxiety,hyperthyroidism,"Hyperthyroidism is overactive thyroid gland.","Medication;Radioactive iodine;Surgery option",Endocrinologist
+abdominal cramping;bloating;diarrhea,celiac disease,"Celiac disease is immune reaction to eating gluten.","Gluten-free diet;Nutrition counseling;Monitor",Gastroenterologist
+fever;joint pain;rash,rheumatic fever,"Rheumatic fever is inflammatory reaction to strep infection.","Antibiotics;Rest;Anti-inflammatory",Cardiologist
+cough;fever;breathing difficulty,respiratory syncytial virus,"RSV is a common respiratory virus especially in children.","Humidifier;Fluids;Rest",Pediatrician
+headache;ear pain;fever,otitis media,"Otitis media is middle ear infection.","Antibiotics if bacterial;Pain relief;Rest",ENT Specialist
+back pain;fever;urinary symptoms,kidney stones,"Kidney stones are hard mineral deposits in kidneys.","Hydration;Pain management;Possible procedure",Urologist
+fever;abdominal pain;nausea,peritonitis,"Peritonitis is inflammation of the abdominal lining.","Emergency care;Antibiotics;Possible surgery",Emergency Physician
+headache;vomiting;confusion,hypertensive crisis,"Hypertensive crisis is severely elevated blood pressure.","Emergency care;Blood pressure medication;Monitoring",Emergency Physician
+cough;chest pain;shortness of breath,pleurisy,"Pleurisy is inflammation of the lung lining.","Rest;Pain relief;Treat underlying cause",Pulmonologist
+fever;headache;muscle pain,influenza,"Influenza is a viral respiratory infection.","Rest;Fluids;Antiviral if early",General Physician
+itching;redness;flaking,eczema,"Eczema is a condition causing inflamed itchy skin.","Moisturize;Avoid irritants;Topical steroids",Dermatologist
+fever;sore throat;swollen tonsils,tonsillitis,"Tonsillitis is inflammation of the tonsils.","Rest;Gargle;Antibiotics if bacterial",ENT Specialist
+abdominal pain;nausea;vomiting,pancreatitis,"Pancreatitis is inflammation of the pancreas.","Fasting;Pain control;IV fluids",Gastroenterologist
+joint pain;morning stiffness;fatigue,fibromyalgia,"Fibromyalgia causes widespread pain and fatigue.","Exercise;Sleep hygiene;Pain management",Rheumatologist
+fever;headache;muscle aches,west nile virus,"West Nile virus is a mosquito-borne illness.","Rest;Supportive care;Hydration",Infectious Disease Specialist
+cough;wheezing;tight chest,bronchial asthma,"Bronchial asthma causes airway narrowing.","Inhaler;Avoid allergens;Action plan",Pulmonologist
+headache;eye strain;neck pain,tension headache,"Tension headache is the most common type of headache.","Rest;Stress management;Pain relief",General Physician
+fever;chills;body aches,influenza a,"Influenza A is a type of flu virus.","Rest;Tamiflu if early;Hydration",General Physician
+nausea;vomiting;headache,motion sickness,"Motion sickness occurs from movement affecting balance.","Avoid reading in motion;Fresh air;Medication",General Physician
+fever;swollen glands;sore throat,infectious mononucleosis,"Infectious mononucleosis is viral infection.","Rest;Avoid contact sports;Hydration",General Physician
+fever;rash;cough,chickenpox,"Chickenpox is highly contagious viral infection.","Calamine;Rest;Avoid scratching",General Physician
+abdominal pain;bloating;gas,indigestion,"Indigestion is discomfort in the upper abdomen.","Small meals;Avoid fatty foods;Chew slowly",General Physician
+headache;dizziness;nausea,dehydration,"Dehydration is lack of sufficient body fluids.","Increase fluid intake;Electrolytes;Rest",General Physician
+fever;sore throat;headache,pharyngitis,"Pharyngitis is inflammation of the throat.","Rest;Gargle;Hydration",ENT Specialist
+chest pain;shortness of breath;anxiety,panic disorder,"Panic disorder involves recurring panic attacks.","Therapy;CBT;Medication if needed",Psychiatrist
+fever;rash;joint pain,parvovirus,"Parvovirus B19 causes fifth disease in children.","Rest;Pain relief;Hydration",Pediatrician
+headache;back pain;fatigue,chronic fatigue syndrome,"Chronic fatigue syndrome causes extreme tiredness.","Pacing;Sleep management;Graded exercise",General Physician
+fever;abdominal pain;bloody stool,dysentery,"Dysentery is intestinal inflammation with bloody diarrhea.","Hydration;Antibiotics;Rest",Infectious Disease Specialist
+cough;sore throat;runny nose,upper respiratory infection,"URI affects the nose throat and sinuses.","Rest;Fluids;Symptom relief",General Physician
+headache;nausea;blurred vision,ocular migraine,"Ocular migraine causes temporary vision loss.","Rest;Dark room;Avoid triggers",Neurologist
+fever;muscle pain;rash,rocky mountain spotted fever,"RMSF is a bacterial infection from tick bites.","Antibiotics;Hospital if severe;Rest",Infectious Disease Specialist
+joint pain;swelling;redness,bursitis,"Bursitis is inflammation of the fluid-filled sacs near joints.","Rest;Ice;Anti-inflammatories",Orthopedist
+fever;headache;eye pain,epidemic typhus,"Epidemic typhus is a bacterial infection from lice.","Antibiotics;Hydration;Delousing",Infectious Disease Specialist
+abdominal pain;nausea;loss of appetite,gastritis,"Gastritis is inflammation of the stomach lining.","Avoid irritants;Small meals;Antacids",Gastroenterologist
+cough;fever;fatigue,walking pneumonia,"Walking pneumonia is mild pneumonia.","Rest;Antibiotics;Fluids",Pulmonologist
+headache;sensitivity to light;nausea,cluster headache,"Cluster headaches cause severe pain around one eye.","Oxygen therapy;Triptans;Preventive meds",Neurologist
+fever;chills;sweating,sepsis,"Sepsis is life-threatening response to infection.","Emergency care;Antibiotics;IV fluids",Emergency Physician
+skin lesions;itching;crusting,impetigo,"Impetigo is a contagious bacterial skin infection.","Antibiotics;Good hygiene;Cover wounds",Dermatologist
+fever;headache;muscle aches,q fever,"Q fever is a bacterial infection from animals.","Antibiotics;Rest;Hydration",Infectious Disease Specialist
+chest pain;shortness of breath;palpitations,arrhythmia,"Arrhythmia is irregular heartbeat.","Avoid stimulants;Medication;Possible ablation",Cardiologist
+headache;stiff neck;light sensitivity,migraine,"Migraine causes severe throbbing headaches.","Dark quiet room;Triptans;Preventive care",Neurologist
+fever;sore throat;fatigue,adenovirus,"Adenovirus causes respiratory and other infections.","Rest;Hydration;Symptom relief",General Physician
+abdominal pain;constipation;bloating,constipation,"Constipation is difficulty with bowel movements.","Fiber;Hydration;Exercise",General Physician
+cough;wheezing;chest congestion,bronchiolitis,"Bronchiolitis affects small airways in lungs.","Humidifier;Fluids;Rest",Pediatrician
+fever;rash;joint pain,rubella,"Rubella is a viral infection causing rash and fever.","Rest;Isolation;Supportive care",General Physician
+headache;eye pain;vision changes,glaucoma,"Glaucoma damages the optic nerve.","Eye drops;Regular monitoring;Possible surgery",Ophthalmologist
+fatigue;muscle weakness;weight loss,addison disease,"Addison disease is adrenal insufficiency.","Steroid replacement;Salt intake;Emergency kit",Endocrinologist
+fever;cough;body aches,seasonal flu,"Seasonal flu is annual influenza infection.","Rest;Fluids;Antiviral if early",General Physician
+nausea;vomiting;dizziness,vestibular neuritis,"Vestibular neuritis is inner ear inflammation.","Rest;Vestibular rehab;Medication",ENT Specialist
+abdominal pain;diarrhea;cramping,lactose intolerance,"Lactose intolerance is inability to digest lactose.","Avoid dairy;Lactase supplements;Calcium alternatives",Gastroenterologist
+headache;fever;neck stiffness,meningococcal meningitis,"Meningococcal meningitis is bacterial meningitis.","Emergency antibiotics;Isolation;Vaccination",Emergency Physician
+cough;sore throat;hoarseness,laryngitis,"Laryngitis is inflammation of the voice box.","Voice rest;Hydration;Humidifier",ENT Specialist
+joint pain;morning stiffness;swelling,osteoarthritis,"Osteoarthritis is joint degeneration from wear.","Exercise;Weight management;Pain relief",Orthopedist
+fever;headache;muscle pain,leptospirosis,"Leptospirosis is bacterial infection from animals.","Antibiotics;Hydration;Rest",Infectious Disease Specialist
+chest tightness;wheezing;cough,asthma attack,"Asthma attack is sudden worsening of asthma.","Use rescue inhaler;Sit upright;Seek help if severe",Pulmonologist
+headache;ear pain;fullness,ear infection,"Ear infection affects middle or outer ear.","Pain relief;Antibiotics if bacterial;Rest",ENT Specialist
+fever;abdominal pain;nausea,diverticulitis,"Diverticulitis is inflammation of pouches in colon.","Clear liquids;Antibiotics;Rest",Gastroenterologist
+fatigue;headache;muscle aches,chronic fatigue,"Chronic fatigue is persistent unexplained tiredness.","Pacing;Sleep;Address underlying causes",General Physician
+cough;fever;breathing difficulty,bronchopneumonia,"Bronchopneumonia affects lungs and bronchi.","Antibiotics;Rest;Oxygen if needed",Pulmonologist
+headache;dizziness;nausea,low blood pressure,"Low blood pressure can cause dizziness.","Increase salt;Stay hydrated;Stand slowly",General Physician
+skin rash;fever;joint pain,drug allergy,"Drug allergy is adverse reaction to medication.","Stop medication;Antihistamines;Emergency if severe",Allergist
+fever;headache;vomiting,encephalopathy,"Encephalopathy is brain dysfunction.","Treat cause;Supportive care;Monitoring",Neurologist
+abdominal pain;diarrhea;fever,coli infection,"E. coli infection affects digestive tract.","Hydration;Rest;Avoid anti-diarrheals",Gastroenterologist
+cough;chest pain;fever,pleural effusion,"Pleural effusion is fluid buildup around lungs.","Treat cause;Possible drainage;Rest",Pulmonologist
+headache;vision loss;nausea,pseudotumor cerebri,"Pseudotumor cerebri causes raised brain pressure.","Weight loss;Medication;Possible shunt",Neurologist
+fever;sore throat;swollen nodes,cytomegalovirus,"CMV is a common virus that can cause illness.","Rest;Hydration;Supportive care",General Physician
+joint pain;rash;fever,still disease,"Still disease is a rare inflammatory condition.","Anti-inflammatories;Immunosuppressants;Rest",Rheumatologist
+cough;shortness of breath;fatigue,pulmonary fibrosis,"Pulmonary fibrosis scars lung tissue.","Oxygen therapy;Medication;Transplant evaluation",Pulmonologist
+headache;nausea;light sensitivity,concussion,"Concussion requires rest and monitoring.","Rest;Avoid screens;Gradual return to activity",Neurologist
+fever;abdominal pain;jaundice,liver abscess,"Liver abscess is pus collection in the liver.","Antibiotics;Drainage;Hospital care",Hepatologist
+itching;redness;swelling,contact dermatitis,"Contact dermatitis is skin reaction to irritants.","Avoid allergen;Topical steroids;Calamine",Dermatologist
+cough;fever;night sweats,lung tuberculosis,"Tuberculosis primarily affects the lungs.","DOTS therapy;Rest;Nutrition",Pulmonologist
+headache;weakness;numbness,stroke,"Stroke occurs when blood flow to brain is blocked.","Emergency care;Clot busters;Rehabilitation",Emergency Physician
+fever;muscle pain;headache,trichinosis,"Trichinosis is parasite from undercooked meat.","Antiparasitic;Pain relief;Rest",Infectious Disease Specialist
+abdominal pain;nausea;vomiting,intestinal obstruction,"Intestinal obstruction blocks food passage.","Hospital care;Possible surgery;IV fluids",Emergency Physician
+cough;wheezing;shortness of breath,asthma exacerbation,"Asthma exacerbation is worsening of asthma.","Rescue inhaler;Oral steroids;Chest monitoring",Pulmonologist
+headache;fever;stiff neck,viral meningitis,"Viral meningitis is inflammation of brain lining.","Rest;Supportive care;Pain relief",Neurologist
+fever;rash;lymph swelling,hiv seroconversion,"HIV seroconversion occurs after exposure.","Medical evaluation;Testing;Counseling",Infectious Disease Specialist
+fatigue;pale skin;cold hands,iron deficiency anemia,"Iron deficiency anemia lacks iron for hemoglobin.","Iron supplements;Iron-rich diet;Vitamin C",Hematologist
+cough;chest pain;fever,empyema,"Empyema is pus in the pleural space.","Drainage;Antibiotics;Possible surgery",Pulmonologist
+headache;ringing ears;hearing loss,meniere disease,"Meniere disease affects inner ear and balance.","Low salt;Diuretics;Vestibular rehab",ENT Specialist
+fever;abdominal pain;diarrhea,amoebic dysentery,"Amoebic dysentery is parasitic intestinal infection.","Antiparasitic;Hydration;Rest",Infectious Disease Specialist
+skin rash;blisters;pain,shingles,"Shingles is reactivation of chickenpox virus.","Antiviral early;Pain relief;Rest",Dermatologist
+cough;fever;breathing difficulty,acute bronchitis,"Acute bronchitis is temporary lung inflammation.","Rest;Humidifier;Symptom relief",General Physician
+headache;nausea;vomiting,brain hemorrhage,"Brain hemorrhage is bleeding in the brain.","Emergency care;Surgery possible;ICU monitoring",Neurologist
+fever;joint pain;rash,reactive arthritis,"Reactive arthritis follows infection.","Anti-inflammatories;Rest;Physical therapy",Rheumatologist
